@@ -1,0 +1,13 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "fauna:scute_shell_helmet" },
+    "tags": ["crafting_table"],
+    "pattern": ["SSS", "S S", "HHH"],
+    "key": {
+      "S": { "item": "minecraft:turtle_scute" },
+      "H": { "item": "minecraft:leather" }
+    },
+    "result": { "item": "minecraft:turtle_helmet" }
+  }
+}

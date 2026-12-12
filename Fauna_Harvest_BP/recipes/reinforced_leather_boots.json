@@ -1,0 +1,13 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "fauna:reinforced_leather_boots" },
+    "tags": ["crafting_table"],
+    "pattern": ["L L", "S S"],
+    "key": {
+      "L": { "item": "minecraft:leather" },
+      "S": { "item": "minecraft:string" }
+    },
+    "result": { "item": "minecraft:leather_boots" }
+  }
+}
